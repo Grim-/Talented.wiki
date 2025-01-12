@@ -1,27 +1,35 @@
 Home
 Welcome to the Talented Framework wiki! This framework provides a flexible and extensible talent tree system for RimWorld mods.
 Features
-* **Dual Tree Types**
-* Active Trees: Traditional talent selection system
-* Passive Trees: Automatic unlocks based on chosen paths
-* **Flexible Path System**
-* Support for mutually exclusive paths
-* Conditional path visibility
-* Hidden upgrade nodes
-* **Built-in Systems**
-* Automatic UI layout strategies
-* Customizable XP formulas
-* Configurable talent gain calculations
-* **Core Upgrade Types**
-* AbilityUpgrade: Enhance or modify abilities
-* HediffEffect: Add or modify health effects
-* OrganEffect: Implement organ-specific modifications
+**Dual Tree Types**
+ Active Trees: Traditional talent selection system
+ Passive Trees: Automatic unlocks based on chosen paths
+ **Flexible Path System**
+ Support for mutually exclusive paths
+ Conditional path visibility
+ Hidden upgrade nodes
+
+
+**Built-in Systems**
+ Automatic UI layout strategies
+ Customizable XP formulas
+ Configurable talent gain calculations
+ **Core Upgrade Types**
+ AbilityUpgrade: Enhance or modify abilities
+ HediffEffect: Add or modify health effects
+ OrganEffect: Implement organ-specific modifications
+
+
 Quick Start
 Installation
 1. Add the framework to your mod's dependencies
 2. Include the necessary references in your project
+
+
 Basic Implementation
 Create your talent tree definition:
+
+
 ```xml
 <Talented.UpgradeTreeDef>
 <defName>Passive_BasicParasiteTree</defName>
@@ -39,6 +47,8 @@ Create your talent tree definition:
 <talentPointFormula>Every5Levels</talentPointFormula>
 </Talented.UpgradeTreeDef>
 ```
+
+
 Experience System
 Experience Formulas
 The framework provides flexible experience gain formulas:
@@ -54,6 +64,8 @@ The framework provides flexible experience gain formulas:
 <levelPeriod>5</levelPeriod>
 </Talented.TalentPointFormulaDef>
 ```
+
+
 Experience Types
 The framework supports multiple types of experience gain:
 ```xml
