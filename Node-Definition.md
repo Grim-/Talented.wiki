@@ -3,8 +3,11 @@ UpgradeTreeNodeDef
 These nodes are the data for the UI element when a user clicks a talent thingy on the UI, there are three types of `UpgradeTreeNodeDef`'s 
 
 `<type>` 
-`Start` Nodes -  These are expected to be the first nodes in the graph (if there are multiple starting locations - still in testing)
+
+`Start`  Nodes -  These are expected to be the first nodes in the graph (if there are multiple starting locations - still in testing)
+
 `Branch` Nodes - These are similar to a regular node except they hold information on newly formed branches.
+
 `Normal` Nodes - These are regular nodes that aren't start nodes or nodes that define where a branching path starts.
 
 
