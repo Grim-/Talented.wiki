@@ -1,6 +1,7 @@
 [[Home]]
 * [[Installation]]
 * [[Quick Start]]
+* [[Files and Structure]]
 * [[Experience System]]
 * [[Upgrade Types]]
 * [[Display Strategies]]
