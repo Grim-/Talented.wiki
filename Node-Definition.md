@@ -24,17 +24,17 @@ The `UpgradeTreeNodeDef` is a fundamental building block in the talent tree syst
 
 There are three distinct types of nodes in the system:
 
-1. **Start Nodes** (`type>Start</type`)
+1. **Start Nodes** (`<type>Start</type>`)
    - Represent the entry points of the talent tree
    - Can have multiple start nodes for different starting locations (experimental feature)
    - Must be properly connected to subsequent nodes in the tree
 
-2. **Branch Nodes** (`type>Branch</type`)
+2. **Branch Nodes** (`<type>Branch</type>`)
    - Special nodes that define the beginning of new branching paths
    - Hold information about newly formed branches in the talent tree
    - Used to create divergent progression paths
 
-3. **Normal Nodes** (`type>Normal</type`)
+3. **Normal Nodes** (`<type>Normal</type>`)
    - Standard nodes that make up the majority of the talent tree
    - Connect to other nodes to form progression paths
    - Not specialized like Start or Branch nodes
