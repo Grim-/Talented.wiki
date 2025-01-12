@@ -14,18 +14,14 @@ Hidden upgrade nodes
 
 
 ### Built-in Systems
-Automatic UI layout strategies
-
-Customizable XP formulas
-
-Configurable talent gain calculations
+* Automatic UI layout strategies
+* Customizable XP formulas
+* Configurable talent gain calculations
 
 ### Core Upgrade Types
-AbilityUpgrade: Enhance or modify abilities
-
-HediffEffect: Add or modify health effects
-
-OrganEffect: Implement organ-specific modifications
+* AbilityUpgrade: Enhance or modify abilities
+* HediffEffect: Add or modify health effects
+* OrganEffect: Implement organ-specific modifications
 
 
 ### Quick Start
@@ -65,6 +61,7 @@ The framework provides flexible experience gain formulas:
       <defName>PerLevel</defName>
       <talentPointWorkerClass>Talented.StandardTalentPointWorker</talentPointWorkerClass>
   </Talented.TalentPointFormulaDef>
+
     <Talented.TalentPointFormulaDef>
         <defName>Every5Levels</defName>
         <talentPointWorkerClass>Talented.PeriodicTalentPointWorker</talentPointWorkerClass>
