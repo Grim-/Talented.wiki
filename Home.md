@@ -1,7 +1,12 @@
 # Welcome to the Talented Framework wiki! 
 
 This framework provides a flexible and extensible talent tree system for RimWorld mods.
-Features
+
+Built with the same principles in mind that Rimworld was built with, almost every system has Def classes and Worker classes that be changed, overridden or just used by themselves.
+
+
+
+
 
 ### Dual Tree Types
 Active Trees: Traditional talent selection system
