@@ -1,5 +1,6 @@
-Home
-Welcome to the Talented Framework wiki! This framework provides a flexible and extensible talent tree system for RimWorld mods.
+# Welcome to the Talented Framework wiki! 
+
+This framework provides a flexible and extensible talent tree system for RimWorld mods.
 Features
 
 ### Dual Tree Types
