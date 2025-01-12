@@ -4,7 +4,7 @@
 * [[Files and Structure]]
   * [[Tree Definition]]
   * [[Node Definition]]
-     *[[UpgradeTreeDef]]
+     * [[UpgradeTreeDef]]
   * [[Upgrade Definition]]
   * [[Path Definition]]
   * [[Display Strategy Definition]]
