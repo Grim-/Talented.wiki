@@ -1,6 +1,8 @@
 # UpgradeTreeNodeDef
 
-The `UpgradeTreeNodeDef` is a fundamental building block in the talent tree system. It represents individual nodes within a talent tree that players can interact with to gain upgrades and progress through different paths of development.
+The `UpgradeTreeNodeDef` is a fundamental building block in the talent tree system. 
+
+It represents individual nodes within a talent tree that players can interact with to gain upgrades and progress through different paths of development.
 
 ## Structure
 
