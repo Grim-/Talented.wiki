@@ -53,46 +53,50 @@ Experience System
 Experience Formulas
 The framework provides flexible experience gain formulas:
 ```xml
-<Talented.TalentPointFormulaDef>
-<defName>PerLevel</defName>
-<talentPointWorkerClass>Talented.StandardTalentPointWorker</talentPointWorkerClass>
-</Talented.TalentPointFormulaDef>
-<Talented.TalentPointFormulaDef>
-<defName>Every5Levels</defName>
-<talentPointWorkerClass>Talented.PeriodicTalentPointWorker</talentPointWorkerClass>
-<pointsPerPeriod>2</pointsPerPeriod>
-<levelPeriod>5</levelPeriod>
-</Talented.TalentPointFormulaDef>
+  <Talented.TalentPointFormulaDef>
+      <defName>PerLevel</defName>
+      <talentPointWorkerClass>Talented.StandardTalentPointWorker</talentPointWorkerClass>
+  </Talented.TalentPointFormulaDef>
+    <Talented.TalentPointFormulaDef>
+        <defName>Every5Levels</defName>
+        <talentPointWorkerClass>Talented.PeriodicTalentPointWorker</talentPointWorkerClass>
+        <pointsPerPeriod>2</pointsPerPeriod>
+        <levelPeriod>5</levelPeriod>
+    </Talented.TalentPointFormulaDef>
 ```
 
 
 Experience Types
 The framework supports multiple types of experience gain:
 ```xml
-<experienceGainSettings>
-<experienceTypes>
-<!-- Damage-based XP -->
-<li Class="Talented.DamageExperienceTypeDef">
-<baseXP>10</baseXP>
-<damageFactor>0.1</damageFactor>
-</li>
-<!-- Skill-based XP -->
-<li Class="Talented.SkillExperienceTypeDef">
-<SkillDef>Shooting</SkillDef>
-<baseXP>2</baseXP>
-</li>
-<!-- Job-based XP -->
-<li Class="Talented.JobExperienceTypeDef">
-<SkillDef>HaulToCell</SkillDef>
-<baseXP>1</baseXP>
-</li>
-<!-- Verb-based XP -->
-<li Class="Talented.VerbExperienceTypeDef">
-<VerbClassName>Verb_BeatFire</VerbClassName>
-<baseXP>1</baseXP>
-</li>
-</experienceTypes>
-</experienceGainSettings>
+    <experienceGainSettings>
+      <experienceTypes>
+        <!-- Base damage XP -->
+        <li Class="Talented.DamageExperienceTypeDef">
+          <baseXP>10</baseXP>
+          <damageFactor>0.1</damageFactor>
+        </li>
+        <li Class="Talented.DamageExperienceTypeDef">
+          <baseXP>10</baseXP>
+          <damageFactor>0.1</damageFactor>
+        </li>
+        <!-- Skill specific -->
+        <li Class="Talented.SkillExperienceTypeDef">
+          <SkillDef>Shooting</SkillDef>
+          <baseXP>2</baseXP>
+        </li>
+        <!-- Job specific -->
+        <li Class="Talented.JobExperienceTypeDef">
+          <SkillDef>HaulToCell</SkillDef>
+          <baseXP>1</baseXP>
+        </li>
+        <!-- Verb specific -->
+        <li Class="Talented.VerbExperienceTypeDef">
+          <VerbClassName>Verb_BeatFire</VerbClassName>
+          <baseXP>1</baseXP>
+        </li>
+      </experienceTypes>
+    </experienceGainSettings>
 ```
 
 Ability XP Integration
