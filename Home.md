@@ -1,34 +1,39 @@
 Home
 Welcome to the Talented Framework wiki! This framework provides a flexible and extensible talent tree system for RimWorld mods.
 Features
-**Dual Tree Types**
+
+### Dual Tree Types
 Active Trees: Traditional talent selection system
 Passive Trees: Automatic unlocks based on chosen paths
 
-**Flexible Path System**
+### Flexible Path System
 Support for mutually exclusive paths
 Conditional path visibility
 Hidden upgrade nodes
 
 
-**Built-in Systems**
+### Built-in Systems
 Automatic UI layout strategies
+
 Customizable XP formulas
+
 Configurable talent gain calculations
 
-**Core Upgrade Types**
+### Core Upgrade Types
 AbilityUpgrade: Enhance or modify abilities
+
 HediffEffect: Add or modify health effects
+
 OrganEffect: Implement organ-specific modifications
 
 
-Quick Start
+### Quick Start
 Installation
 1. Add the framework to your mod's dependencies
 2. Include the necessary references in your project
 
 
-Basic Implementation
+### Basic Implementation
 Create your talent tree definition:
 
 
@@ -51,7 +56,7 @@ Create your talent tree definition:
 ```
 
 
-Experience System
+### Experience System
 Experience Formulas
 The framework provides flexible experience gain formulas:
 ```xml
@@ -115,69 +120,103 @@ Add XP gain to abilities using the XPExtension:
 </AbilityDef>
 ```
 
-Skinning System
+### Skinning System
 The framework includes a comprehensive skinning system for customizing the talent tree's appearance:
 ```xml
 <Talented.UpgradeTreeSkinDef>
-<defName>DefaultTreeSkin</defName>
-<label>Default Tree Skin</label>
-<description>Default visual style for upgrade trees</description>
+  <defName>DefaultTreeSkin</defName>
+  <label>Default Tree Skin</label>
+  <description>Default visual style for upgrade trees</description>
+
   <!-- Background configuration -->
-<backgroundTexturePath>UI/Tree/defaultbackground</backgroundTexturePath>
-<backgroundColor>(1, 1, 1)</backgroundColor>
+  <backgroundTexturePath>UI/Tree/defaultbackground</backgroundTexturePath>
+  <backgroundColor>(1, 1, 1)</backgroundColor>
+
   <!-- Node appearance -->
-<nodeTexturePath>UI/Tree/defaultNode</nodeTexturePath>
-<nodeSize>60</nodeSize>
-<nodeSpacing>15</nodeSpacing>
+  <nodeTexturePath>UI/Tree/defaultNode</nodeTexturePath>
+  <nodeSize>60</nodeSize>
+  <nodeSpacing>15</nodeSpacing>
+
   <!-- Connection appearance -->
-<defaultConnectionTexturePath>UI/Tree/defaultconnection</defaultConnectionTexturePath>
-<connectionThickness>1.5</connectionThickness>
-<showConnectionArrows>true</showConnectionArrows>
-<arrowSize>10</arrowSize>
+  <defaultConnectionTexturePath>UI/Tree/defaultconnection</defaultConnectionTexturePath>
+  <connectionThickness>1.5</connectionThickness>
+  <showConnectionArrows>true</showConnectionArrows>
+  <arrowSize>10</arrowSize>
+
   <!-- Color scheme -->
-<unlockedNodeColor>(0.2, 0.8, 0.2)</unlockedNodeColor>
-<availableNodeColor>(0.5, 0.5, 0.5)</availableNodeColor>
-<lockedNodeColor>(0.8, 0.2, 0.2)</lockedNodeColor>
-<pathSelectedColor>(1, 1, 0)</pathSelectedColor>
-<pathExcludedColor>(1, 0, 0)</pathExcludedColor>
-<pathAvailableColor>(1, 1, 1)</pathAvailableColor>
+  <unlockedNodeColor>(0.2, 0.8, 0.2)</unlockedNodeColor>
+  <availableNodeColor>(0.5, 0.5, 0.5)</availableNodeColor>
+  <lockedNodeColor>(0.8, 0.2, 0.2)</lockedNodeColor>
+  <pathSelectedColor>(1, 1, 0)</pathSelectedColor>
+  <pathExcludedColor>(1, 0, 0)</pathExcludedColor>
+  <pathAvailableColor>(1, 1, 1)</pathAvailableColor>
+
   <!-- Connection colors -->
-<unlockedConnectionColor>(0.2, 0.8, 0.2, 0.8)</unlockedConnectionColor>
-<activeConnectionColor>(0.8, 0.8, 0.2, 0.6)</activeConnectionColor>
-<inactiveConnectionColor>(0.5, 0.5, 0.5, 0.3)</inactiveConnectionColor>
+  <unlockedConnectionColor>(0.2, 0.8, 0.2, 0.8)</unlockedConnectionColor>
+  <activeConnectionColor>(0.8, 0.8, 0.2, 0.6)</activeConnectionColor>
+  <inactiveConnectionColor>(0.5, 0.5, 0.5, 0.3)</inactiveConnectionColor>
+
   <!-- Text configuration -->
-<labelOffset>5</labelOffset>
-<pathLabelOffset>25</pathLabelOffset>
-<labelFont>Small</labelFont>
-<labelColor>(1, 1, 1)</labelColor>
-  <!-- Toolbar configuration -->
-<toolbarHeight>35</toolbarHeight>
+  <labelOffset>5</labelOffset>
+  <pathLabelOffset>25</pathLabelOffset>
+  <labelFont>Small</labelFont>
+  <labelColor>(1, 1, 1)</labelColor>
+
+    <!-- Toolbar configuration -->
+    <toolbarHeight>35</toolbarHeight>
 </Talented.UpgradeTreeSkinDef>
 ```
 
 Gene Integration
 The framework can be integrated with RimWorld's gene system:
 ```xml
-<Talented.TalentedGeneDef>
-<defName>Protean_BasicGene</defName>
-<label>Protean_BasicGene</label>
-<description>Protean_BasicGene</description>
-<geneClass>Protean.Gene_Parasite</geneClass>
-<resourceGizmoThresholds>
-<li>0.25</li>
-<li>0.5</li>
-<li>0.75</li>
-</resourceGizmoThresholds>
-<barColor>(3, 3, 138)</barColor>
-<abilities>
-<li>Protean_ToggleSuit</li>
-</abilities>
-<MainTreeDef>Active_BasicParasiteTree</MainTreeDef>
-<SecondaryTreeDef>Passive_BasicParasiteTree</SecondaryTreeDef>
-<experienceFormula>Basic_LinearXP</experienceFormula>
-<TabLabel>Talents</TabLabel>
-  <!-- Experience gain settings here -->
-</Talented.TalentedGeneDef>
+  <Talented.TalentedGeneDef>
+    <defName>Protean_BasicGene</defName>
+    <label>Protean_BasicGene</label>
+    <description>Protean_BasicGene</description>
+    <geneClass>Protean.Gene_Parasite</geneClass>
+    <resourceGizmoThresholds>
+      <li>0.25</li>
+      <li>0.5</li>
+      <li>0.75</li>
+    </resourceGizmoThresholds>
+    <barColor>(3, 3, 138)</barColor>
+    <abilities>
+      <li>Protean_ToggleSuit</li>
+    </abilities>
+    <MainTreeDef>Active_BasicParasiteTree</MainTreeDef>
+    <SecondaryTreeDef>Passive_BasicParasiteTree</SecondaryTreeDef>
+    <experienceFormula>Basic_LinearXP</experienceFormula>
+    <TabLabel>Talents</TabLabel>
+    <experienceGainSettings>
+      <experienceTypes>
+        <!-- Base damage XP -->
+        <li Class="Talented.DamageExperienceTypeDef">
+          <baseXP>10</baseXP>
+          <damageFactor>0.1</damageFactor>
+        </li>
+        <li Class="Talented.DamageExperienceTypeDef">
+          <baseXP>10</baseXP>
+          <damageFactor>0.1</damageFactor>
+        </li>
+        <!-- Skill specific -->
+        <li Class="Talented.SkillExperienceTypeDef">
+          <SkillDef>Shooting</SkillDef>
+          <baseXP>2</baseXP>
+        </li>
+        <!-- Job specific -->
+        <li Class="Talented.JobExperienceTypeDef">
+          <SkillDef>HaulToCell</SkillDef>
+          <baseXP>1</baseXP>
+        </li>
+        <!-- Verb specific -->
+        <li Class="Talented.VerbExperienceTypeDef">
+          <VerbClassName>Verb_BeatFire</VerbClassName>
+          <baseXP>1</baseXP>
+        </li>
+      </experienceTypes>
+    </experienceGainSettings>
+  </Talented.TalentedGeneDef>
 ```
 Upgrade Types
 Sequential vs Cumulative
