@@ -3,6 +3,7 @@
 The talent tree's visual appearance is highly customizable through the UpgradeTreeSkinDef. Every aspect of the UI can be modified or replaced, from textures to colors and spacing. The system includes fallback mechanisms that will automatically use default assets if custom elements are missing or incorrectly configured.
 
 Background Configuration
+
 The tree background can be customized with both textures and colors:
 ```xml
 <backgroundTexturePath>UI/MyCustomBackground</backgroundTexturePath>
