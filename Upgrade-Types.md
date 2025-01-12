@@ -82,7 +82,7 @@ Tree nodes define the structure and progression of upgrades. Each node can conta
 
 ### Node Properties
 
-1. Position
+1. Position (Only used by the manual placement display strategy)
    - Defines node location in the tree
    - Uses (x,y) coordinates
    - Example: `<position>(23,12)</position>`
