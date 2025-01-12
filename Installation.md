@@ -24,74 +24,161 @@ Add to your mod's About.xml:
 
 1. Define Your Gene:
 ```xml
-<Talented.TalentedGeneDef>
-    <defName>MyMod_TalentGene</defName>
-    <label>My Gene</label>
-    <description>A gene with talents.</description>
-    <geneClass>MyMod.MyCustomGene</geneClass>
-    <MainTreeDef>MyMod_ActiveTree</MainTreeDef>
-    <SecondaryTreeDef>MyMod_PassiveTree</SecondaryTreeDef>
-</Talented.TalentedGeneDef>
+  <Talented.TalentedGeneDef>
+    <defName>Protean_BasicGene</defName>
+    <label>Protean_BasicGene</label>
+    <description>Protean_BasicGene</description>
+    <geneClass>Protean.Gene_Parasite</geneClass>
+    <resourceGizmoThresholds>
+      <li>0.25</li>
+      <li>0.5</li>
+      <li>0.75</li>
+    </resourceGizmoThresholds>
+    <barColor>(3, 3, 138)</barColor>
+    <abilities>
+      <li>Protean_ToggleSuit</li>
+    </abilities>
+    <MainTreeDef>Active_BasicParasiteTree</MainTreeDef>
+    <SecondaryTreeDef>Passive_BasicParasiteTree</SecondaryTreeDef>
+    <experienceFormula>Basic_LinearXP</experienceFormula>
+    <TabLabel>Talents</TabLabel>
+    <experienceGainSettings>
+      <experienceTypes>
+        <!-- Base damage XP -->
+        <li Class="Talented.DamageExperienceTypeDef">
+          <baseXP>10</baseXP>
+          <damageFactor>0.1</damageFactor>
+        </li>
+        <li Class="Talented.DamageExperienceTypeDef">
+          <baseXP>10</baseXP>
+          <damageFactor>0.1</damageFactor>
+        </li>
+        <!-- Skill specific -->
+        <li Class="Talented.SkillExperienceTypeDef">
+          <SkillDef>Shooting</SkillDef>
+          <baseXP>2</baseXP>
+        </li>
+        <!-- Job specific -->
+        <li Class="Talented.JobExperienceTypeDef">
+          <SkillDef>HaulToCell</SkillDef>
+          <baseXP>1</baseXP>
+        </li>
+        <!-- Verb specific -->
+        <li Class="Talented.VerbExperienceTypeDef">
+          <VerbClassName>Verb_BeatFire</VerbClassName>
+          <baseXP>1</baseXP>
+        </li>
+      </experienceTypes>
+    </experienceGainSettings>
+  </Talented.TalentedGeneDef>
 ```
 
 2. Create Your Trees:
 ```xml
-<MyMod.CustomTreeDef ParentName="Talented.UpgradeTreeDef">
-    <defName>MyMod_ActiveTree</defName>
-    <treeName>Combat Skills</treeName>
+  <Talented.UpgradeTreeDef>
+    <defName>Active_BasicParasiteTree</defName>
+    <dimensions>(10,10)</dimensions>
     <nodes>
-        <li>MyMod_StartNode</li>
+      <li>ParasiteBasicMetabolism</li>
     </nodes>
     <availablePaths>
-        <li>MyMod_MeleePath</li>
-        <li>MyMod_RangedPath</li>
+      <li>ParasitePath</li>
+      <li>SymbiosisPath</li>
+      <li>SymbiosisPathBranch1_A</li>
+      <li>SymbiosisPathBranch1_B</li>
     </availablePaths>
-</MyMod.CustomTreeDef>
+    <displayStrategy>VerticalStrategy</displayStrategy>
+    <talentPointFormula>PerLevel</talentPointFormula>
+  </Talented.UpgradeTreeDef>
 ```
 
 3. Define Path Options:
 ```xml
-<MyMod.CustomPathDef ParentName="Talented.UpgradePathDef">
-    <defName>MyMod_MeleePath</defName>
-    <label>Melee Mastery</label>
+  <Talented.UpgradePathDef>
+    <defName>SymbiosisPath</defName>
+    <pathDescription>Symbiosis Path</pathDescription>
     <exclusiveWith>
-        <li>MyMod_RangedPath</li>
+      <li>ParasitePath</li>
     </exclusiveWith>
-</MyMod.CustomPathDef>
+  </Talented.UpgradePathDef>
 ```
 
 4. Create Tree Nodes:
 ```xml
-<MyMod.CustomNodeDef ParentName="Talented.UpgradeTreeNodeDef">
-    <defName>MyMod_StartNode</defName>
-    <position>(0,0)</position>
-    <type>Start</type>
+  <Talented.UpgradeTreeNodeDef>
+    <defName>SymbiosisPathNode1</defName>
+    <position>(23,12)</position>
+    <type>Branch</type>
+    <sequential>true</sequential>
     <upgrades>
-        <li>MyMod_BasicCombatUpgrade</li>
+      <li>SensoryEnhancementUpgrade</li>
+      <li>CombatReflexesUpgrade</li>
+      <li>AuxiliaryHeartUpgrade</li>
     </upgrades>
+    <path>SymbiosisPath</path>
     <connections>
-        <li>MyMod_MeleeNode1</li>
-        <li>MyMod_RangedNode1</li>
+      <li>SymbiosisPathNode2</li>
+      <li>SymbiosisPathNode3</li>
     </connections>
-</MyMod.CustomNodeDef>
+    <branchPaths>
+      <li>
+        <path>SymbiosisPathBranch1_A</path>
+        <nodes>
+          <li>SymbiosisPathNode2</li>
+        </nodes>
+      </li>
+      <li>
+        <path>SymbiosisPathBranch1_B</path>
+        <nodes>
+          <li>SymbiosisPathNode3</li>
+        </nodes>
+      </li>
+    </branchPaths>
+  </Talented.UpgradeTreeNodeDef>
 ```
 
 5. Define Your Upgrades:
 ```xml
-<MyMod.CustomUpgradeDef ParentName="Talented.UpgradeDef">
-    <defName>MyMod_BasicCombatUpgrade</defName>
-    <label>Combat Basics</label>
-    <description>Basic combat training.</description>
-    <abilityEffects>
-        <li>
-            <abilities>
-                <li>
-                    <abilityDef>MyMod_BasicStrike</abilityDef>
-                </li>
-            </abilities>
-        </li>
-    </abilityEffects>
-</MyMod.CustomUpgradeDef>
+    <!-- Auxiliary Heart -->
+    <Talented.UpgradeDef>
+        <defName>AuxiliaryHeartUpgrade</defName>
+        <label>Auxiliary Heart</label>
+              <uiIconPath>DragonBall1</uiIconPath>
+        <description>Grows an additional heart to improve blood circulation and stamina.</description>
+        <parasiteLevelRequired>4</parasiteLevelRequired>
+        <organEffects>
+            <li>
+                <addedOrganHediff>AuxiliaryHeart</addedOrganHediff>
+                <isAddition>true</isAddition>
+            </li>
+        </organEffects>
+    </Talented.UpgradeDef>
+
+    <HediffDef ParentName="ImplantHediffBase">
+        <defName>AuxiliaryHeart</defName>
+        <label>auxiliary heart</label>
+        <description>An additional parasitic heart has grown to support the circulatory system.</description>
+        <defaultLabelColor>(0.5, 0.8, 0.5)</defaultLabelColor>
+        <addedPartProps>
+            <solid>true</solid>
+            <partEfficiency>1.0</partEfficiency>
+            <betterThanNatural>true</betterThanNatural>
+        </addedPartProps>
+        <stages>
+            <li>
+                <statOffsets>
+                    <MoveSpeed>0.15</MoveSpeed>
+                    <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>BloodPumping</capacity>
+                        <offset>0.5</offset>
+                    </li>
+                </capMods>
+            </li>
+        </stages>
+    </HediffDef>
 ```
 
 ## Key Points
