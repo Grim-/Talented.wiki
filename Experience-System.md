@@ -7,15 +7,15 @@ The mod features a comprehensive experience and talent point system that allows 
 Experience can be gained through multiple sources, all of which are configurable:
 
 ```xml
-<experienceGainSettings>
+<Talented.ExperienceGainSettings>
     <experienceTypes>
-        <li Class="DamageExperienceTypeDef">
+        <li Class="Talented.DamageExperienceTypeDef">
             <baseXP>1.0</baseXP>
             <damageFactor>0.1</damageFactor>
             <multiplierStat>ShootingAccuracyPawn</multiplierStat>
         </li>
     </experienceTypes>
-</experienceGainSettings>
+</Talented.ExperienceGainSettings>
 ```
 
 ### Experience Sources
@@ -38,24 +38,24 @@ Experience can be gained through multiple sources, all of which are configurable
 
 The system includes several specialized experience type definitions:
 
-1. DamageExperienceTypeDef
+1. Talented.DamageExperienceTypeDef
    - Handles combat-related experience
    - Configurable damage-to-experience ratio
    - Supports both dealing and taking damage
 
-2. SkillExperienceTypeDef
+2. Talented.SkillExperienceTypeDef
    - Links to vanilla RimWorld skills
    - Converts skill experience gains to talent experience
 
-3. JobExperienceTypeDef
+3. Talented.JobExperienceTypeDef
    - Rewards completing specific jobs
    - Configurable base experience per job
 
-4. VerbExperienceTypeDef
+4. Talented.VerbExperienceTypeDef
    - Handles weapon and ability usage
    - Can be tied to specific verb types
 
-5. AbilityExperienceTypeDef
+5. Talented.AbilityExperienceTypeDef
    - Specialized handling for abilities
    - Supports custom experience values per ability
 
@@ -64,12 +64,12 @@ The system includes several specialized experience type definitions:
 Talent points are awarded based on configurable formulas:
 
 ```xml
-<TalentPointFormulaDef>
+<Talented.TalentPointFormulaDef>
     <defName>StandardProgression</defName>
     <pointsPerPeriod>2</pointsPerPeriod>
     <levelPeriod>5</levelPeriod>
     <talentPointWorkerClass>Talented.StandardTalentPointWorker</talentPointWorkerClass>
-</TalentPointFormulaDef>
+</Talented.TalentPointFormulaDef>
 ```
 
 ### Configuration Options
@@ -91,11 +91,11 @@ Talent points are awarded based on configurable formulas:
 Level progression can be customized through experience formulas:
 
 ```xml
-<ExperienceFormulaDef>
+<Talented.ExperienceFormulaDef>
     <defName>LinearProgression</defName>
     <baseExperience>100</baseExperience>
     <experienceWorkerClass>Talented.LinearExperienceFormula</experienceWorkerClass>
-</ExperienceFormulaDef>
+</Talented.ExperienceFormulaDef>
 ```
 
 ### Available Formula Types
@@ -106,7 +106,7 @@ Level progression can be customized through experience formulas:
 
 2. Custom Formulas
    - Create custom progression curves
-   - Implement through ExperienceFormulaWorker class
+   - Implement through Talented.ExperienceFormulaWorker class
 
 ## Integration System
 
@@ -132,16 +132,16 @@ The system can be extended through:
 Here's a complete example that sets up experience gain for combat:
 
 ```xml
-<TalentedGeneDef>
+<Talented.TalentedGeneDef>
     <defName>CombatTalent</defName>
     <experienceGainSettings>
         <experienceTypes>
-            <li Class="DamageExperienceTypeDef">
+            <li Class="Talented.DamageExperienceTypeDef">
                 <baseXP>1.0</baseXP>
                 <damageFactor>0.15</damageFactor>
                 <multiplierStat>MeleeHitChance</multiplierStat>
             </li>
-            <li Class="VerbExperienceTypeDef">
+            <li Class="Talented.VerbExperienceTypeDef">
                 <baseXP>5.0</baseXP>
                 <VerbClassName>Verse.Verb_MeleeAttack</VerbClassName>
             </li>
@@ -149,5 +149,5 @@ Here's a complete example that sets up experience gain for combat:
     </experienceGainSettings>
     <experienceFormula>LinearProgression</experienceFormula>
     <talentPointFormula>StandardProgression</talentPointFormula>
-</TalentedGeneDef>
+</Talented.TalentedGeneDef>
 ```
