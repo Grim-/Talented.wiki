@@ -17,6 +17,8 @@ Hidden upgrade nodes
 * Automatic UI layout strategies
 * Customizable XP formulas
 * Configurable talent gain calculations
+* Skinning
+* Basic resource system for abilities, similar to hemogen or psyfocus.
 
 ### Core Upgrade Types
 * AbilityUpgrade: Enhance or modify abilities
