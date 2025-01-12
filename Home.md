@@ -2,22 +2,24 @@ Home
 Welcome to the Talented Framework wiki! This framework provides a flexible and extensible talent tree system for RimWorld mods.
 Features
 **Dual Tree Types**
- Active Trees: Traditional talent selection system
- Passive Trees: Automatic unlocks based on chosen paths
- **Flexible Path System**
- Support for mutually exclusive paths
- Conditional path visibility
- Hidden upgrade nodes
+Active Trees: Traditional talent selection system
+Passive Trees: Automatic unlocks based on chosen paths
+
+**Flexible Path System**
+Support for mutually exclusive paths
+Conditional path visibility
+Hidden upgrade nodes
 
 
 **Built-in Systems**
- Automatic UI layout strategies
- Customizable XP formulas
- Configurable talent gain calculations
- **Core Upgrade Types**
- AbilityUpgrade: Enhance or modify abilities
- HediffEffect: Add or modify health effects
- OrganEffect: Implement organ-specific modifications
+Automatic UI layout strategies
+Customizable XP formulas
+Configurable talent gain calculations
+
+**Core Upgrade Types**
+AbilityUpgrade: Enhance or modify abilities
+HediffEffect: Add or modify health effects
+OrganEffect: Implement organ-specific modifications
 
 
 Quick Start
