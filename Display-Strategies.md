@@ -2,6 +2,9 @@
 
 Display strategies determine how nodes are positioned within the talent tree's visual layout. Each strategy implements different algorithms for node placement and can be defined through XML.
 
+You would define which `displayStratgey` to use in the `Talented.UpgradeTreeDef`, for the moment only Horizontal, Vertical and FixedPosition are considered stable.
+
+
 ## Core Concepts
 
 Display strategies handle the mathematical positioning of nodes in the tree. To implement a strategy, it must conform to the `ITreeDisplayStrategy` interface and provide a parameterless constructor. Strategies can be defined and configured through XML configuration files.
