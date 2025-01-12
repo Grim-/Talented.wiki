@@ -9,6 +9,3 @@
 * [[Skinning System]]
 **Integration**
 * [[Gene Integration]]
-**Reference**
-* [[Best Practices]]
-* [[Troubleshooting]]
