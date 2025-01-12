@@ -1,5 +1,4 @@
 [[Home]]
-**Getting Started**
 * [[Installation]]
 * [[Quick Start]]
 * [[Experience System]]
