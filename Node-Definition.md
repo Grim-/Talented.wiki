@@ -100,6 +100,7 @@ The `connections` field defines how nodes link together in the talent tree:
 - Each connection represents a possible progression path
 - Multiple connections allow for branching paths
 - Connections are used for both visual representation and progression logic
+- It is very important these connections are set correctly.
 
 ## Visibility Control
 
