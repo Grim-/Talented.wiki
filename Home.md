@@ -136,6 +136,7 @@ The framework includes a comprehensive skinning system for customizing the talen
 <toolbarHeight>35</toolbarHeight>
 </Talented.UpgradeTreeSkinDef>
 ```
+
 Gene Integration
 The framework can be integrated with RimWorld's gene system:
 ```xml
@@ -164,43 +165,14 @@ Upgrade Types
 Sequential vs Cumulative
 * **Sequential Upgrades**: Each level replaces the previous effect
 * **Cumulative Upgrades**: Effects stack with each level
-Example implementation:
-```csharp
-public class MySequentialUpgrade : SequentialUpgradeNode {
-protected override void ApplyUpgradeEffect(int level) {
-// Implementation
-}
-}
-```
+
 Built-in Upgrade Types
 * **AbilityUpgrade**: Enhance or modify abilities
 * **HediffEffect**: Add or modify health effects
 * **OrganEffect**: Implement organ-specific modifications
+
 Display Strategies
 The framework provides several built-in layout strategies:
 * **LinearStrategy**: Arranges nodes in a straight line
 * **VerticalStrategy**: Arranges nodes vertically with branching paths
 * **CircularStrategy**: Organizes nodes in a circular pattern
-Best Practices
-Path Design
-* Keep mutually exclusive paths balanced
-* Provide clear progression routes
-* Use visibility conditions to guide progression
-XP Balance
-* Consider using StatDefs for fine-tuned control
-* Balance XP gains across different activities
-* Test progression rates thoroughly
-Performance
-* Cache calculated values where appropriate
-* Minimize unnecessary recalculations
-* Consider using the built-in caching system
-Troubleshooting
-Common Issues
-XP Not Being Awarded
-* Verify ModExtension configuration
-* Check for correct pawn reference
-* Ensure XP system patches are active
-Upgrade Effects Not Applying
-* Validate upgrade node configuration
-* Check for conflicting modifications
-* Verify path requirements are met
