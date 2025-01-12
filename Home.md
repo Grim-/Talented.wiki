@@ -82,6 +82,7 @@ The framework supports multiple types of experience gain:
 </experienceTypes>
 </experienceGainSettings>
 ```
+
 Ability XP Integration
 Add XP gain to abilities using the XPExtension:
 ```xml
@@ -94,7 +95,8 @@ Add XP gain to abilities using the XPExtension:
     </li>
   </modExtensions>
 </AbilityDef>
-\`\`\`
+```
+
 Skinning System
 The framework includes a comprehensive skinning system for customizing the talent tree's appearance:
 ```xml
