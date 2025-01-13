@@ -138,29 +138,6 @@ Nodes can be hidden or shown based on certain conditions:
    - Consider the impact of many simultaneous non-sequential upgrades
 
 
-
-## <Talented.UpgradeDef>
-
-```xml
-    <Talented.UpgradeDef>
-        <defName>AuxiliaryHeartUpgrade</defName>
-        <label>Auxiliary Heart</label>
-              <uiIconPath>DragonBall1</uiIconPath>
-        <description>Grows an additional heart to improve blood circulation and stamina.</description>
-        <parasiteLevelRequired>4</parasiteLevelRequired>
-        <organEffects>
-            <li>
-                <addedOrganHediff>AuxiliaryHeart</addedOrganHediff>
-                <isAddition>true</isAddition>
-            </li>
-        </organEffects>
-    </Talented.UpgradeDef>
-```
-
-
-
-
-
 This is a list of UpgradeTreeNodeDefs which establishes the parent(`ParasiteBasicMetabolism`)-child (`ParasitePathNode1`, `SymbiosisPathNode1`)  relationship between nodes, this is required for layout and validation purposes.
 
 ```xml
