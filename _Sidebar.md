@@ -7,6 +7,7 @@
      * [[UpgradeTreeDef]]
      * [[UpgradeTreeNodeDef]]
      * [[UpgradeDef]]
+     * [[UpgradePathDef]]
   * [[Upgrade Definition]]
   * [[Path Definition]]
   * [[Display Strategy Definition]]
