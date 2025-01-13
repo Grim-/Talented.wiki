@@ -106,7 +106,7 @@ To create a custom talent point formula:
 
 ## Technical Notes
 
-- All formula workers are instantiated using `Activator.CreateInstance`
+- All formula workers are instantiated using `Activator.CreateInstance` and as such any custom classes MUST contain a parameterless constructor.
 - Custom properties must be properly initialized in your worker classes
 - Consider performance implications for complex calculations
 - Ensure your formulas handle edge cases (negative levels, zero values, etc.)
