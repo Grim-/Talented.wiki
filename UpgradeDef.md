@@ -2,6 +2,9 @@
 ## <Talented.UpgradeDef>
 
 ```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <!-- Auxiliary Heart -->
     <Talented.UpgradeDef>
         <defName>AuxiliaryHeartUpgrade</defName>
         <label>Auxiliary Heart</label>
@@ -15,4 +18,33 @@
             </li>
         </organEffects>
     </Talented.UpgradeDef>
+
+    <HediffDef ParentName="ImplantHediffBase">
+        <defName>AuxiliaryHeart</defName>
+        <label>auxiliary heart</label>
+        <description>An additional parasitic heart has grown to support the circulatory system.</description>
+        <defaultLabelColor>(0.5, 0.8, 0.5)</defaultLabelColor>
+        <addedPartProps>
+            <solid>true</solid>
+            <partEfficiency>1.0</partEfficiency>
+            <betterThanNatural>true</betterThanNatural>
+        </addedPartProps>
+        <stages>
+            <li>
+                <statOffsets>
+                    <MoveSpeed>0.15</MoveSpeed>
+                    <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>BloodPumping</capacity>
+                        <offset>0.5</offset>
+                    </li>
+                </capMods>
+            </li>
+        </stages>
+    </HediffDef>
+
+</Defs>
+
 ```
