@@ -11,7 +11,4 @@
      * [[UpgradePathDef]]
   * [[Display Strategy Definition]]
   * [[Formula Definition]]
-* [[Experience System]]
-* [[Display Strategies]]
-* [[Skinning System]]
 * [[Gene Integration]]
