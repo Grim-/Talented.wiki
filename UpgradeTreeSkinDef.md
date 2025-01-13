@@ -1,5 +1,8 @@
 ## <Talented.UpgradeTreeSkinDef>
 
+`UpgradeTreeSkinDef` this defines all the various UI images used by the talent tree, almost every single part of the UI can be changed per tree, if an image is missing it will fall back to defaults.
+
+
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
