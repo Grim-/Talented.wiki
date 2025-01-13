@@ -3,6 +3,7 @@
 * [[Quick Start]]
 * [[Files and Structure]]
   * [[Tree Definition]]
+     * [[UpgradeTreeSkinDef]]
   * [[Node Definition]]
      * [[UpgradeTreeDef]]
      * [[UpgradeTreeNodeDef]]
