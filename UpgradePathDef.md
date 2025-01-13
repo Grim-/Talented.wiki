@@ -1,6 +1,10 @@
 ## <Talented.UpgradePathDef>
 
 
+`UpgradePathDef` define specific upgrade paths, and the `UpgradePathDef` these are mutually exclusive with.
+
+You can have as many paths as you want, exclusive or otherwise.
+
 ```xml
     <Talented.UpgradePathDef>
       <defName>ParasitePath</defName>
