@@ -42,12 +42,42 @@ The description will automatically list what hediffs, abilities, or organs are b
 You can have an upgrade grant the character either a hediff, a specific organ or an ability, pure stat upgrades will be coming soon.
 
 
+Stat Upgrade
+
+```xml
+  <Talented.TalentDef>
+      <defName>ArmorUpgrade</defName>
+      <label>Enhanced Defense</label>
+      <description>Improves overall armor effectiveness by 5%.</description>
+      <parasiteLevelRequired>4</parasiteLevelRequired>
+      <statEffects>
+          <li>
+              <statDef>ArmorRating_Sharp</statDef>
+              <value>1.05</value>
+              <operation>Add</operation>
+          </li>
+          <li>
+              <statDef>ArmorRating_Blunt</statDef>
+              <value>1.05</value>
+              <operation>Add</operation>
+          </li>
+          <li>
+              <statDef>ArmorRating_Sharp</statDef>
+              <value>1.05</value>
+              <operation>Add</operation>
+          </li>
+      </statEffects>
+  </Talented.TalentDef>
+```
+
+
+Hediff Upgrade
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
     <!-- Auxiliary Heart -->
-    <Talented.UpgradeDef>
+    <Talented.TalentDef>
         <defName>AuxiliaryHeartUpgrade</defName>
         <label>Auxiliary Heart</label>
               <uiIconPath>DragonBall1</uiIconPath>
@@ -59,7 +89,7 @@ You can have an upgrade grant the character either a hediff, a specific organ or
                 <isAddition>true</isAddition>
             </li>
         </organEffects>
-    </Talented.UpgradeDef>
+    </Talented.TalentDef>
 
     <HediffDef ParentName="ImplantHediffBase">
         <defName>AuxiliaryHeart</defName>
@@ -90,3 +120,36 @@ You can have an upgrade grant the character either a hediff, a specific organ or
 </Defs>
 
 ```
+
+AbilityUpgrade
+
+```xml
+  <Talented.TalentDef>
+      <defName>ShadowStrikeUpgrade</defName>
+      <label>Shadow Strike</label>
+      <description>Grants the ability to briefly become invisible and perform a powerful strike.</description>
+      <parasiteLevelRequired>4</parasiteLevelRequired>
+      <abilityEffects>
+          <li>
+              <abilities>
+                  <li>
+                      <abilityDef>ShadowStrikeAbility</abilityDef>
+                  </li>
+              </abilities>
+          </li>
+      </abilityEffects>
+  </Talented.TalentDef>
+
+  <AbilityDef>
+      <defName>ShadowStrikeAbility</defName>
+      <label>shadow strike</label>
+      <description>Briefly become invisible and gain bonus damage on your next attack.</description>
+      <iconPath>Abilities/ShadowStrike</iconPath>
+      <targetRequired>False</targetRequired>
+      <verbProperties>
+          <verbClass>Verb_CastAbility</verbClass>
+      </verbProperties>
+  </AbilityDef>
+```
+
+
