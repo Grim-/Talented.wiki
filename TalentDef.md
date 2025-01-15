@@ -5,6 +5,8 @@ TalentDefs define what bonuses a character receives when spending talent points.
 ## Available Effect Types
 
 You can define three types of effects in your upgrades:
+
+
 ### Stat Effects
 Allows for modification of a Pawns stats, this includes custom (modded) stats.
 
@@ -37,9 +39,9 @@ The description will automatically list what hediffs, abilities, or organs are b
 ## Future Features
 
 - Pure stat upgrades are planned for a future update
-`UpgradeDef` defined an upgrade, this would be referenced in a list on the UpgradeTreeNodeDef to grant that upgrade from that node.
+`TalentDef` defined an upgrade, this would be referenced in a list on the TalentTreeNodeDef to grant that upgrade from that node.
 
-You can have an upgrade grant the character either a hediff, a specific organ or an ability, pure stat upgrades will be coming soon.
+You can have an upgrade grant the character either a stat increase, a hediff, a specific organ or an ability.
 
 
 Stat Upgrade
