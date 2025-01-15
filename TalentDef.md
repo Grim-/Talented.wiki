@@ -1,10 +1,13 @@
-## <Talented.UpgradeDef>
+## <Talented.TalentDef>
 
-UpgradeDefs define what bonuses a character receives when spending talent points. These are referenced by UpgradeTreeNodes to determine what upgrades are available at each point in the talent tree.
+TalentDefs define what bonuses a character receives when spending talent points. These are referenced by UpgradeTreeNodes to determine what upgrades are available at each point in the talent tree.
 
 ## Available Effect Types
 
 You can define three types of effects in your upgrades:
+### Stat Effects
+Allows for modification of a Pawns stats, this includes custom (modded) stats.
+
 
 ### Hediff Effects
 Add health conditions or modifications to the character. Useful for adding straight stat buffs, health conditions, or other effects that are normally applied through hediffs.
