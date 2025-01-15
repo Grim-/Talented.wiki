@@ -1,10 +1,10 @@
-## <Talented.UpgradeTreeNodeDef>
+## <Talented.TalentTreeNodeDef>
 
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-    <Talented.UpgradeTreeNodeDef>
+    <Talented.TalentTreeNodeDef>
       <defName>ParasiteBasicMetabolism</defName>
       <type>Start</type>
       <upgrades>
@@ -14,7 +14,7 @@
         <li>ParasitePathNode1</li>
         <li>SymbiosisPathNode1</li>
       </connections>
-    </Talented.UpgradeTreeNodeDef>
+    </Talented.TalentTreeNodeDef>
 
 </Defs>
 
