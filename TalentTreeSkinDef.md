@@ -1,12 +1,12 @@
-## <Talented.UpgradeTreeSkinDef>
+## <Talented.TalentTreeSkinDef>
 
-`UpgradeTreeSkinDef` this defines all the various UI images used by the talent tree, almost every single part of the UI can be changed per tree, if an image is missing it will fall back to defaults.
+`TalentTreeSkinDef` this defines all the various UI images used by the talent tree, almost every single part of the UI can be changed per tree, if an image is missing it will fall back to defaults.
 
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-<Talented.UpgradeTreeSkinDef>
+<Talented.TalentTreeSkinDef>
   <defName>DefaultTreeSkin</defName>
   <label>Default Tree Skin</label>
   <description>Default visual style for upgrade trees</description>
@@ -47,7 +47,7 @@
 
     <!-- Toolbar configuration -->
     <toolbarHeight>35</toolbarHeight>
-</Talented.UpgradeTreeSkinDef>
+</Talented.TalentTreeSkinDef>
 </Defs>
 
 ```
