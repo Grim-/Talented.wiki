@@ -1,13 +1,13 @@
-# UpgradeTreeNodeDef
+# TalentTreeNodeDef
 
-The `UpgradeTreeNodeDef` is a fundamental building block in the talent tree system. 
+The `TalentTreeNodeDef` is a fundamental building block in the talent tree system. 
 
 It represents individual nodes within a talent tree that players can interact with to gain upgrades and progress through different paths of development.
 
 ## Structure
 
 ```xml
-<Talented.UpgradeTreeNodeDef>
+<Talented.TalentTreeNodeDef>
     <defName>NodeIdentifier</defName>
     <type>NodeType</type>
     <upgrades>
@@ -19,7 +19,7 @@ It represents individual nodes within a talent tree that players can interact wi
     </connections>
     <hide>true/false</hide>
     <prerequisitesToShow></prerequisitesToShow>
-</Talented.UpgradeTreeNodeDef>
+</Talented.TalentTreeNodeDef>
 ```
 
 ## Node Type
