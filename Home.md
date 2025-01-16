@@ -26,6 +26,7 @@ Hidden upgrade nodes
 * Basic resource system for abilities, similar to hemogen or psyfocus.
 
 ### Core Upgrade Types
+* StatEffect : Upgrade any pawn stat.
 * AbilityUpgrade: Enhance or modify abilities
 * HediffEffect: Add or modify health effects
 * OrganEffect: Implement organ-specific modifications
@@ -42,7 +43,7 @@ Create your talent tree definition:
 
 
 ```xml
-<Talented.UpgradeTreeDef>
+<Talented.TalentTreeDef>
 <defName>Passive_BasicParasiteTree</defName>
 <dimensions>(10,10)</dimensions>
 <nodes>
@@ -56,7 +57,7 @@ Create your talent tree definition:
 </availablePaths>
 <displayStrategy>VerticalStrategy</displayStrategy>
 <talentPointFormula>Every5Levels</talentPointFormula>
-</Talented.UpgradeTreeDef>
+</Talented.TalentTreeDef>
 ```
 
 
@@ -84,14 +85,15 @@ The framework supports multiple types of experience gain:
     <experienceGainSettings>
       <experienceTypes>
         <!-- Base damage XP -->
-        <li Class="Talented.DamageExperienceTypeDef">
-          <baseXP>10</baseXP>
-          <damageFactor>0.1</damageFactor>
-        </li>
-        <li Class="Talented.DamageExperienceTypeDef">
-          <baseXP>10</baseXP>
-          <damageFactor>0.1</damageFactor>
-        </li>
+            <li Class="Talented.DamageTakenExperienceTypeDef">
+                <baseXP>10</baseXP>
+                <damageFactor>0.1</damageFactor>
+            </li>
+            
+            <li Class="Talented.DamageDealtExperienceTypeDef">
+                <baseXP>10</baseXP>
+                <damageFactor>0.1</damageFactor>
+            </li>
         <!-- Skill specific -->
         <li Class="Talented.SkillExperienceTypeDef">
           <SkillDef>Shooting</SkillDef>
@@ -128,7 +130,7 @@ Add XP gain to abilities using the XPExtension:
 ### Skinning System
 The framework includes a comprehensive skinning system for customizing the talent tree's appearance:
 ```xml
-<Talented.UpgradeTreeSkinDef>
+<Talented.TalentTreeSkinDef>
   <defName>DefaultTreeSkin</defName>
   <label>Default Tree Skin</label>
   <description>Default visual style for upgrade trees</description>
@@ -169,7 +171,7 @@ The framework includes a comprehensive skinning system for customizing the talen
 
     <!-- Toolbar configuration -->
     <toolbarHeight>35</toolbarHeight>
-</Talented.UpgradeTreeSkinDef>
+</Talented.TalentTreeSkinDef>
 ```
 
 Gene Integration
@@ -229,6 +231,7 @@ Sequential vs Cumulative
 * **Cumulative Upgrades**: Effects stack with each level
 
 Built-in Upgrade Types
+* **AbilityUpgrade**: Add or modify stats
 * **AbilityUpgrade**: Enhance or modify abilities
 * **HediffEffect**: Add or modify health effects
 * **OrganEffect**: Implement organ-specific modifications
