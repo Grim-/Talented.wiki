@@ -8,15 +8,22 @@ TalentDefs define what bonuses a character receives when spending talent points.
       <label>Enhanced Defense</label>
       <description>Improves overall armor effectiveness by 5%.</description>
       <parasiteLevelRequired>4</parasiteLevelRequired>
+
+      <!-- The Stat modifications this Talent applies when acquired by the player -->
       <statEffects>
       </statEffects>
 
+
+      <!-- The Hediffs this Talent applies when acquired by the player -->
       <hediffEffects>
       </hediffEffects>
 
+      <!-- The Organs this Talent grants when acquired by the player -->
       <organEffects>
       </organEffects>
 
+
+      <!-- The Abilities this Talent grants when acquired by the player -->
       <abilityEffects>
       </abilityEffects>
   </Talented.TalentDef>
