@@ -2,6 +2,27 @@
 
 TalentDefs define what bonuses a character receives when spending talent points. These are referenced by UpgradeTreeNodes to determine what upgrades are available at each point in the talent tree.
 
+```xml
+  <Talented.TalentDef>
+      <defName>ArmorUpgrade</defName>
+      <label>Enhanced Defense</label>
+      <description>Improves overall armor effectiveness by 5%.</description>
+      <parasiteLevelRequired>4</parasiteLevelRequired>
+      <statEffects>
+      </statEffects>
+
+      <hediffEffects>
+      </hediffEffects>
+
+      <organEffects>
+      </organEffects>
+
+      <abilityEffects>
+      </abilityEffects>
+  </Talented.TalentDef>
+```
+
+
 ## Available Effect Types
 
 You can define three types of effects in your upgrades:
