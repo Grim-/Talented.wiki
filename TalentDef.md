@@ -6,7 +6,6 @@ TalentDefs define what bonuses a character receives when spending talent points.
 
 You can define three types of effects in your upgrades:
 
-
 ### Stat Effects
 Allows for modification of a Pawns stats, this includes custom (modded) stats.
 
@@ -36,11 +35,6 @@ Add or modify organs. Use this when you want to give characters new organs or mo
 
 The description will automatically list what hediffs, abilities, or organs are being added unless you provide a custom one.
 
-## Future Features
-
-- Pure stat upgrades are planned for a future update
-`TalentDef` defined an upgrade, this would be referenced in a list on the TalentTreeNodeDef to grant that upgrade from that node.
-
 You can have an upgrade grant the character either a stat increase, a hediff, a specific organ or an ability.
 
 
@@ -53,16 +47,6 @@ Stat Upgrade
       <description>Improves overall armor effectiveness by 5%.</description>
       <parasiteLevelRequired>4</parasiteLevelRequired>
       <statEffects>
-          <li>
-              <statDef>ArmorRating_Sharp</statDef>
-              <value>1.05</value>
-              <operation>Add</operation>
-          </li>
-          <li>
-              <statDef>ArmorRating_Blunt</statDef>
-              <value>1.05</value>
-              <operation>Add</operation>
-          </li>
           <li>
               <statDef>ArmorRating_Sharp</statDef>
               <value>1.05</value>
