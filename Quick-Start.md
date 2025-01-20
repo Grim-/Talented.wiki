@@ -6,9 +6,6 @@ Quick start :
 - Visit the [Talent Tree Web App](https://grim-.github.io/Talented/) and create your talent tree by connecting the nodes together, export the XML into a .xml file, place this file somewhere in your Defs directory.
 
 - Define a gene, the gene will manage and apply the tree
-- Reference your generated TalentTreeDef in either the `<MainTreeDef>` or `<SecondaryTreeDef>` tag
-- Load the game up and apply the newly created gene to a Pawn, this will show the Talent tab and any trees from any talent genes, each tree has its own data and is entirely seperate.
-
 
 ```xml
   <Talented.TalentedGeneDef>
@@ -65,3 +62,9 @@ Quick start :
       <TabLabel>Talents</TabLabel>
   </Talented.TalentedGeneDef>
 ```
+
+- Reference your generated TalentTreeDef in either the `<MainTreeDef>` or `<SecondaryTreeDef>` tag
+- Load the game up and apply the newly created gene to a Pawn, this will show the Talent tab and any trees from any talent genes, each tree has its own data and is entirely seperate.
+
+
+
