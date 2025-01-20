@@ -12,5 +12,6 @@
   * [[Display Strategy Definition]]
   * [[Formula Definition]]
 * [[Gene Integration]]
+* [[FullTreeExample]]
 * [[https://grim-.github.io/Talented/]]
 
