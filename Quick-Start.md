@@ -3,7 +3,7 @@
 Quick start :
 
 - Add the Talented mod as a dependcy of your own mod
-- Visit the [Talent Tree Web App](https://grim-.github.io/Talented/) and create your talent tree by connecting the nodes together, export the XML into a .xml file, place this file somewhere in your Defs directory.
+- Visit the [Talent Tree Web App](https://grim-.github.io/Talented/) and create your talent tree by connecting the nodes together, export the XML into a .xml file, place this file somewhere in your Defs directory. (You can also always do this manually by copying the Example Talent Tree and renaming the defs.
 
 - Define a gene, the gene will manage and apply the tree
 
