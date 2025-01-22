@@ -6,8 +6,8 @@ Built with the same principles in mind that Rimworld was built with, almost ever
 
 
 Create your talent tree definition using the handy web app, where you can visually design your trees and the upgrades and paths! [Talent Talent Tree Creator WebApp](https://grim-.github.io/Talented/)
-
-
+![](https://github.com/Grim-/Talented/blob/main/docs/Example_StarTree_Game.png)
+![](https://github.com/Grim-/Talented/blob/main/docs/Example_StarTree_Web.png)
 
 
 
@@ -48,9 +48,6 @@ Add XP gain to abilities using the XPExtension:
 ### Skinning System
 The framework includes a comprehensive skinning system for customizing the talent tree's appearance:
 
-
-Gene Integration
-The framework can be integrated with RimWorld's gene system:
 
 Upgrade Types
 Sequential vs Cumulative
