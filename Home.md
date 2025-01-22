@@ -1,66 +1,102 @@
-# Welcome to the Talented Framework wiki! 
+# Welcome to the **Talented Framework** Wiki!
 
-This framework provides a flexible and extensible talent tree system for RimWorld mods.
+This framework provides a flexible and extensible talent tree system for RimWorld mods. Built with the same principles that RimWorld was developed upon, almost every system in Talented has **Def classes** and **Worker classes** that can be customized, overridden, or used independently.
 
-Built with the same principles in mind that Rimworld was built with, almost every system has Def classes and Worker classes that be changed, overridden or just used by themselves.
+---
 
+## **Getting Started**
 
-Create your talent tree definition using the handy web app, where you can visually design your trees and the upgrades and paths! [Talent Talent Tree Creator WebApp](https://grim-.github.io/Talented/)
-![](https://github.com/Grim-/Talented/blob/main/docs/Example_StarTree_Game.png)
-![](https://github.com/Grim-/Talented/blob/main/docs/Example_StarTree_Web.png)
+Create your talent tree definitions using the **visual design web app**, where you can intuitively design your trees, upgrades, and paths:
 
+[**[Talent Tree Creator Web App](https://grim-.github.io/Talented/)**](https://grim-.github.io/Talented/)
 
+Head over to the "Getting Started" section to learn how to set up your own talent tree!
 
-### Tree Handler Types
-Active Trees: Traditional talent selection system
-Passive Trees: Automatic unlocks based on chosen paths
+---
 
-### Flexible Path System
-Support for mutually exclusive paths
-Conditional path visibility
-Hidden upgrade nodes
-Custom Node Unlock Rules
+### **Example Previews**
 
-### Built-in Systems
-* Automatic UI layout strategies
-* Customizable XP formulas
-* Configurable talent gain calculations
-* Skinning
-* Basic resource system for abilities, similar to hemogen or psyfocus.
+#### In-Game Example:
+![StarTree In-Game Example](https://github.com/Grim-/Talented/blob/main/docs/Example_StarTree_Game.png)
 
-### Core Upgrade Types
-* StatEffect : Upgrade any pawn stat.
-* AbilityUpgrade: Enhance or modify abilities
-* HediffEffect: Add or modify health effects
-* OrganEffect: Implement organ-specific modifications
+#### Web App Example:
+![StarTree Web App Example](https://github.com/Grim-/Talented/blob/main/docs/Example_StarTree_Web.png)
 
-### Experience System
-Experience Formulas
-The framework provides flexible experience gain formulas:
+---
 
-Customizable Experience Sources
-The framework supports multiple types of experience gain:
+## **Features Overview**
 
-Ability XP Integration
-Add XP gain to abilities using the XPExtension:
+### **Tree Handler Types**
 
+- **Active Trees**: Traditional talent selection system.
+- **Passive Trees**: Automatic unlocks based on chosen paths.
 
-### Skinning System
-The framework includes a comprehensive skinning system for customizing the talent tree's appearance:
+### **Flexible Path System**
 
+- **Mutually Exclusive Paths**: Support for paths that lock out others.
+- **Conditional Path Visibility**: Define visibility rules for specific paths.
+- **Hidden Upgrade Nodes**: Unlock hidden upgrades based on specific conditions.
+- **Custom Node Unlock Rules**: Fully customizable rules for node unlocking.
 
-Upgrade Types
-Sequential vs Cumulative
-* **Sequential Upgrades**: Each level replaces the previous effect
-* **Cumulative Upgrades**: Effects stack with each level
+### **Built-in Systems**
 
-Built-in Upgrade Types
-* **AbilityUpgrade**: Add or modify stats
-* **AbilityUpgrade**: Enhance or modify abilities
-* **HediffEffect**: Add or modify health effects
-* **OrganEffect**: Implement organ-specific modifications
+- **Automatic UI Layout Strategies**: Dynamic and configurable layout options.
+- **Customizable XP Formulas**: Define your own XP gain systems.
+- **Configurable Talent Gain Calculations**: Adjust calculations to fit your mod’s needs.
+- **Skinning**: Modify the talent tree’s appearance to suit your theme.
+- **Resource System**: Includes a basic system for abilities (e.g., hemogen or psyfocus).
 
-Display Strategies
-The framework provides several built-in layout strategies:
-* **FixedPositionStrategy**: Arranges nodes based on their manually set positions, generally used in combination with the Web app.
-* **VerticalStrategy**: Arranges nodes vertically with branching paths
+---
+
+## **Core Upgrade Types**
+
+- **StatEffect**: Upgrade any pawn stat.
+- **AbilityUpgrade**: Enhance or modify abilities.
+- **HediffEffect**: Add or modify health effects.
+- **OrganEffect**: Implement organ-specific modifications.
+
+---
+
+## **Experience System**
+
+### **Experience Formulas**
+
+The framework offers flexible formulas for experience gain, allowing:
+
+- **Customizable Experience Sources**: Define various experience-gaining actions or events.
+- **Ability XP Integration**: Add XP gain directly to abilities using the **XPExtension**.
+
+---
+
+## **Skinning System**
+
+Talented includes a comprehensive skinning system for customizing the appearance of the talent tree to fit the style of your mod.
+
+---
+
+## **Upgrade Types**
+
+### **Sequential vs. Cumulative**
+
+- **Sequential Upgrades**: Each level replaces the previous effect.
+- **Cumulative Upgrades**: Effects stack with each level.
+
+### **Built-in Upgrade Types**
+
+- **AbilityUpgrade**: Add or modify stats.
+- **AbilityUpgrade**: Enhance or modify abilities.
+- **HediffEffect**: Add or modify health effects.
+- **OrganEffect**: Implement organ-specific modifications.
+
+---
+
+## **Display Strategies**
+
+The framework provides several built-in layout strategies to organize your talent trees:
+
+- **FixedPositionStrategy**: Arranges nodes based on manually set positions, typically used with the web app.
+- **VerticalStrategy**: Arranges nodes vertically with branching paths.
+
+---
+
+Explore the rest of this wiki to dive deeper into the features, configurations, and best practices for building your talent trees using the **Talented Framework**!
