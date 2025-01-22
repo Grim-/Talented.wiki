@@ -11,6 +11,7 @@ Generally the Web app will generate these as needed but you can also create them
     <Talented.TalentTreeNodeDef>
       <defName>ParasiteBasicMetabolism</defName>
       <type>Start</type>
+      <sequential>false</sequential> <!-- A TalentTreeNode that is sequential will remove previous upgrades when applying the next -->
       <upgrades>
         <li>BasicMetabolismUpgrade</li>
       </upgrades>
