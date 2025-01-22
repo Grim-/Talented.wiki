@@ -16,8 +16,8 @@ Visit the [**[Talent Tree Web App](https://grim-.github.io/Talented/)**](https:/
 ## **Step 3: Define a `Talented.TalentedGeneDef`**
 Define a `Talented.TalentedGeneDef` to manage and apply your talent tree. This definition will handle the talent mechanics and ensure the Talent tab appears in the user interface if it’s not already visible.
 
-### Example Placeholder:
-```
+### Example :
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
