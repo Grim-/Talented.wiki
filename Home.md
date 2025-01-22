@@ -5,7 +5,9 @@ This framework provides a flexible and extensible talent tree system for RimWorl
 Built with the same principles in mind that Rimworld was built with, almost every system has Def classes and Worker classes that be changed, overridden or just used by themselves.
 
 
-It was built to be easy to use with the [companion Web app](https://grim-.github.io/Talented/) for building trees visually.
+Create your talent tree definition using the handy web app, where you can visually design your trees and the upgrades and paths! [Talent Talent Tree Creator WebApp](https://grim-.github.io/Talented/)
+
+
 
 
 
@@ -31,17 +33,6 @@ Custom Node Unlock Rules
 * AbilityUpgrade: Enhance or modify abilities
 * HediffEffect: Add or modify health effects
 * OrganEffect: Implement organ-specific modifications
-
-
-### Quick Start
-Installation
-1. Add the framework to your mod's dependencies
-2. Include the necessary references in your project
-
-
-### Basic Implementation
-Create your talent tree definition using the handy web app, where you can visually design your trees and the upgrades and paths! [Talent Talent Tree Creator WebApp](https://grim-.github.io/Talented/)
-
 
 ### Experience System
 Experience Formulas
