@@ -170,4 +170,4 @@ In the `<TalentTrees>` list within your `<Talented.TalentedGeneDef>`, reference 
    - The talent trees from the applied gene are functioning correctly.
 
 ### Notes:
-Each talent tree maintains its own independent data, ensuring separation and modularity for complex setups.
+Each talent tree maintains its own independent data (Experience, level and points), ensuring separation and modularity for complex setups.
