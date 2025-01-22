@@ -16,7 +16,7 @@ Visit the [**[Talent Tree Web App](https://grim-.github.io/Talented/)**](https:/
 - **Manual Creation Option**: Alternatively, you can copy and modify the example talent tree XML definitions.
 
 
-Here for example is a very simple TalentTreeDef it defines 4 nodes, using TalentDefs provided in Talented core files.
+Here for example is a very simple `<Talented.TalentTreeDef>` it defines 4 nodes, using TalentDefs provided in Talented core files.
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -86,8 +86,11 @@ Here for example is a very simple TalentTreeDef it defines 4 nodes, using Talent
 
 ---
 
-## **Step 3: Define a `Talented.TalentedGeneDef`**
-Define a `Talented.TalentedGeneDef` to manage and apply your talent tree. This definition will handle the talent mechanics and ensure the Talent tab appears in the user interface if it’s not already visible.
+## **Step 3: Define a `<Talented.TalentedGeneDef>`**
+Define a `<Talented.TalentedGeneDef>` to manage and apply your talent tree. 
+
+This definition will handle the talent mechanics and ensure the Talent tab appears in the user interface if it’s not already visible.
+
 
 ### Example :
 ```xml
@@ -100,7 +103,7 @@ Define a `Talented.TalentedGeneDef` to manage and apply your talent tree. This d
       <description>A gene with talent tree mechanics.</description>
       <!-- Tree Configuration -->
       <TalentTrees>
-        <li>TestTree</li>
+        <li>VerySimpleTree</li>
       </TalentTrees>
 
       <!-- Experience System -->
@@ -155,7 +158,7 @@ Define a `Talented.TalentedGeneDef` to manage and apply your talent tree. This d
 ---
 
 ## **Step 4: Reference Your Talent Tree**
-In the `TalentTrees` list within your `Talented.TalentedGeneDef`, reference the `TalentTreeDef` that you created. You can include multiple talent trees, which will all be granted by this gene.
+In the `<TalentTrees>` list within your `<Talented.TalentedGeneDef>`, reference the `<Talented.TalentTreeDef>` that you created. You can include multiple talent trees, which will all be granted by this gene.
 
 ---
 
