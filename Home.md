@@ -1,6 +1,10 @@
 # Welcome to the **Talented Framework** Wiki!
 
-This framework provides a flexible and extensible talent tree system for RimWorld mods. Built with the same principles that RimWorld was developed upon, almost every system in Talented has **Def classes** and **Worker classes** that can be customized, overridden, or used independently.
+
+
+Talented is a flexible and extensible talent tree system framewirk for RimWorld mods.
+
+Built with the same principles that RimWorld was developed upon, almost every system in Talented has **Def classes** and **Worker classes** that can be customized, overridden, or used independently.
 
 ---
 
