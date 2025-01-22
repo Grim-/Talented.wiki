@@ -2,6 +2,7 @@
 
 ## **Step 1: Add Talented as a Dependency**
 Add the **Talented** mod as a dependency for your mod to ensure compatibility and functionality.
+Make sure Talented loads before your own Mod.
 
 ---
 
