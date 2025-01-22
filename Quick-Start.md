@@ -2,12 +2,15 @@
 
 ## **Step 1: Add Talented as a Dependency**
 Add the **Talented** mod as a dependency for your mod to ensure compatibility and functionality.
+
 Make sure Talented loads before your own Mod.
 
 ---
 
 ## **Step 2: Design Your Talent Tree**
-Visit the [**[Talent Tree Web App](https://grim-.github.io/Talented/)**](https://grim-.github.io/Talented/) to visually design your talent tree. Connect nodes together, configure their properties, and export the design as an XML file.
+Visit the [**[Talent Tree Web App](https://grim-.github.io/Talented/)**](https://grim-.github.io/Talented/) to visually design your talent tree.
+
+ Connect nodes together, configure their properties, and export the design as an XML file.
 
 - **Save the Exported File**: Place the exported XML file in your mod’s `Defs` directory.
 - **Manual Creation Option**: Alternatively, you can copy and modify the example talent tree XML definitions.
