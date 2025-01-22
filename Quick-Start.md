@@ -15,6 +15,75 @@ Visit the [**[Talent Tree Web App](https://grim-.github.io/Talented/)**](https:/
 - **Save the Exported File**: Place the exported XML file in your mod’s `Defs` directory.
 - **Manual Creation Option**: Alternatively, you can copy and modify the example talent tree XML definitions.
 
+
+Here for example is a very simple TalentTreeDef it defines 4 nodes, using TalentDefs provided in Talented core files.
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <Talented.TalentTreeDef>
+    <defName>VerySimpleTree</defName>
+    <dimensions>(600,400)</dimensions>
+    <handlerClass>Talented.ActiveTreeHandler</handlerClass>
+    <nodes>
+      <li>Node_1737540185696_9332</li>
+    </nodes>
+    <availablePaths>
+    </availablePaths>
+    <displayStrategy>FixedPosition</displayStrategy>
+    <talentPointFormula>PerLevel</talentPointFormula>
+  </Talented.TalentTreeDef>
+
+  <Talented.TalentTreeNodeDef>
+    <defName>Node_1737540185696_9332</defName>
+    <label>Root</label>
+    <position>(276,262)</position>
+    <type>Start</type>
+    <upgrades>
+      <li>ArmorUpgrade</li>
+    </upgrades>
+    <connections>
+      <li>Node_1737540185696_4918</li>
+      <li>Node_1737540185696_250</li>
+      <li>Node_1737540185696_3426</li>
+    </connections>
+  </Talented.TalentTreeNodeDef>
+
+  <Talented.TalentTreeNodeDef>
+    <defName>Node_1737540185696_250</defName>
+    <label>New Node</label>
+    <position>(275,126)</position>
+    <type>Normal</type>
+    <upgrades>
+      <li>WarriorStrengthUpgrade</li>
+    </upgrades>
+  </Talented.TalentTreeNodeDef>
+
+  <Talented.TalentTreeNodeDef>
+    <defName>Node_1737540185696_4918</defName>
+    <label>New Node</label>
+    <position>(374,224)</position>
+    <type>Normal</type>
+    <upgrades>
+      <li>SwiftMovementUpgrade</li>
+    </upgrades>
+  </Talented.TalentTreeNodeDef>
+
+  <Talented.TalentTreeNodeDef>
+    <defName>Node_1737540185696_3426</defName>
+    <label>New Node</label>
+    <position>(174,226)</position>
+    <type>Normal</type>
+    <upgrades>
+      <li>BattleFuryUpgrade</li>
+    </upgrades>
+  </Talented.TalentTreeNodeDef>
+
+</Defs>
+```
+
+
+
 ---
 
 ## **Step 3: Define a `Talented.TalentedGeneDef`**
