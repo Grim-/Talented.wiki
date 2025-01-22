@@ -12,10 +12,14 @@ Generally the Web app will generate these as needed but you can also create them
       <defName>ParasiteBasicMetabolism</defName>
       <type>Start</type>
       <sequential>false</sequential> <!-- A TalentTreeNode that is sequential will remove previous upgrades when applying the next -->
+      <hide>false</hide><!-- Should this node start hidden -->
+      <prerequisitesToShow> <!-- Talents required to show hidden node -->
+        <li>SomeTalentDef</li>
+       </prerequisitesToShow>
       <upgrades>
         <li>BasicMetabolismUpgrade</li>
       </upgrades>
-      <connections>
+      <connections> <!-- Any descendant nodes connected to this node -->
         <li>ParasitePathNode1</li>
         <li>SymbiosisPathNode1</li>
       </connections>
