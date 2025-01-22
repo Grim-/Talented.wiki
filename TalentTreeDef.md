@@ -12,7 +12,7 @@ The web app can generate these for you when you export your node arrangement.
     <treeName>A Test Talent Tree</treeName>
     <dimensions>(800,600)</dimensions>
     <handlerClass>Talented.ActiveTreeHandler</handlerClass>
-    <skin></skin>
+    <skin>DefaultTreeSkin</skin>
     <nodes>
       <li>ROOT_NODE</li>
     </nodes>
@@ -26,4 +26,35 @@ The web app can generate these for you when you export your node arrangement.
     <talentPointFormula>PerLevel</talentPointFormula>
   </Talented.TalentTreeDef>
 ```
+### TalentTreeDef Fields
 
+#### treeName
+- **Type:** `string`
+- **Description:** The name of the talent tree shown to the user.
+- **Example:** `"A Test Talent Tree"`
+
+#### dimensions
+- **Type:** `IntVec2`
+- **Description:** The dimensions of the talent tree layout, generally in pixels or logical units.
+- **Example:** `"(800,600)"`
+
+#### handlerClass
+- **Type:** `Type`
+- **Description:** Specifies the type of handler that defines the behavior of the tree. 
+  - `ActiveTreeHandler`: Requires user input to unlock nodes.
+  - `PassiveTreeHandler`: Automatically unlocks nodes under certain conditions.
+- **Example:** `"Talented.ActiveTreeHandler"`
+
+#### skin
+- **Type:** `TalentTreeSkinDef`
+- **Description:** The visual style for the tree. Defaults to `"DefaultTreeSkin"` if none is specified.
+- **Example:** `"DefaultTreeSkin"`
+
+#### nodes
+- **Type:** `List<TalentTreeNodeDef>`
+- **Description:** A list of root or start nodes in the talent tree. Typically includes the first node of the tree.
+- **Example:**
+  ```xml
+  <nodes>
+    <li>ROOT_NODE</li>
+  </nodes>
