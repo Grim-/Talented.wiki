@@ -1,31 +1,26 @@
 ## <Talented.TalentDef>
 
 TalentDefs define what bonuses a character receives when spending talent points. These are referenced by UpgradeTreeNodes to determine what upgrades are available at each point in the talent tree.
+![image](https://github.com/user-attachments/assets/c0eaa3ce-147a-486f-b8f7-84fe19e80534)
 
 ```xml
   <Talented.TalentDef>
       <defName>ArmorUpgrade</defName>
       <label>Enhanced Defense</label>
       <description>Improves overall armor effectiveness by 5%.</description>
-      <parasiteLevelRequired>4</parasiteLevelRequired>
-
-      <!-- The Stat modifications this Talent applies when acquired by the player -->
+      <levelRequired>4</levelRequired>
       <statEffects>
+          <li>
+              <statDef>ArmorRating_Sharp</statDef>
+              <value>1.05</value>
+              <operation>Add</operation>
+          </li>
+          <li>
+              <statDef>ArmorRating_Blunt</statDef>
+              <value>1.05</value>
+              <operation>Add</operation>
+          </li>
       </statEffects>
-
-
-      <!-- The Hediffs this Talent applies when acquired by the player -->
-      <hediffEffects>
-      </hediffEffects>
-
-      <!-- The Organs this Talent grants when acquired by the player -->
-      <organEffects>
-      </organEffects>
-
-
-      <!-- The Abilities this Talent grants when acquired by the player -->
-      <abilityEffects>
-      </abilityEffects>
   </Talented.TalentDef>
 ```
 
@@ -51,7 +46,7 @@ Add or modify organs. Use this when you want to give characters new organs or mo
 
 - `defName`: Unique identifier for your upgrade
 - `label`: What shows up in the UI
-- `parasiteLevelRequired`: Minimum parasite level needed for this upgrade
+- `levelRequired`: Minimum parasite level needed for this upgrade
 - At least one effect type (hediff, ability, or organ)
 
 ## Optional Fields
@@ -73,7 +68,7 @@ Stat Upgrade
       <defName>ArmorUpgrade</defName>
       <label>Enhanced Defense</label>
       <description>Improves overall armor effectiveness by 5%.</description>
-      <parasiteLevelRequired>4</parasiteLevelRequired>
+      <levelRequired>4</levelRequired>
       <statEffects>
           <li>
               <statDef>ArmorRating_Sharp</statDef>
@@ -96,7 +91,7 @@ Hediff Upgrade
         <label>Auxiliary Heart</label>
               <uiIconPath>DragonBall1</uiIconPath>
         <description>Grows an additional heart to improve blood circulation and stamina.</description>
-        <parasiteLevelRequired>4</parasiteLevelRequired>
+        <levelRequired>4</levelRequired>
         <organEffects>
             <li>
                 <addedOrganHediff>AuxiliaryHeart</addedOrganHediff>
@@ -142,7 +137,7 @@ AbilityUpgrade
       <defName>ShadowStrikeUpgrade</defName>
       <label>Shadow Strike</label>
       <description>Grants the ability to briefly become invisible and perform a powerful strike.</description>
-      <parasiteLevelRequired>4</parasiteLevelRequired>
+      <levelRequired>4</levelRequired>
       <abilityEffects>
           <li>
               <abilities>
