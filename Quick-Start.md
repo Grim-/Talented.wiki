@@ -5,6 +5,18 @@ Add the **Talented** mod as a dependency for your mod to ensure compatibility an
 
 Make sure Talented loads before your own Mod.
 
+```xml
+	<modDependencies>
+		<li>
+			<packageId>com.emo.talented</packageId>
+			<displayName>Talented - Talent Tree Framework</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3412307423</steamWorkshopUrl>
+			<downloadUrl>https://github.com/Grim-/Talented</downloadUrl>
+		</li>
+	</modDependencies>
+```
+
+
 ---
 
 ## **Step 2: Design Your Talent Tree**
