@@ -6,7 +6,6 @@
      * [[TalentTreeDef]]
      * [[TalentTreeNodeDef]]
      * [[TalentDef]]
-     * [[TalentPathDef]]
   * [[Display Strategy Definition]]
   * [[Formula Definition]]
 * [[Gene Integration]]
