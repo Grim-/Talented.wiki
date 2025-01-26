@@ -40,19 +40,41 @@ The web app can generate these for you when you export your node arrangement.
 
 ```xml
   <Talented.TalentTreeDef>
-    <defName>TestTree</defName>
-    <treeName>A Test Talent Tree</treeName>
-    <dimensions>(800,600)</dimensions>
+    <defName>GenericExampleTree</defName>
+    <dimensions>(600,400)</dimensions>
     <handlerClass>Talented.ActiveTreeHandler</handlerClass>
     <skin>DefaultTreeSkin</skin>
     <nodes>
       <li>ROOT_NODE</li>
     </nodes>
     <availablePaths>
-      <li>MagePath</li>
-      <li>WarriorPath</li>
-      <li>RoguePath</li>
-      <li>Lizard</li>
+      <li>
+        <name>DeathKnightPath</name>
+        <pathDescription></pathDescription>
+        <pathColor>(0,0,0)</pathColor>
+        <exclusiveWith>
+          <li>GravityMagePath</li>
+          <li>BuccaneerPath</li>
+        </exclusiveWith>
+      </li>
+      <li>
+        <name>BuccaneerPath</name>
+        <pathDescription></pathDescription>
+        <pathColor>(0,0,0)</pathColor>
+        <exclusiveWith>
+          <li>GravityMagePath</li>
+          <li>DeathKnightPath</li>
+        </exclusiveWith>
+      </li>
+      <li>
+        <name>GravityMagePath</name>
+        <pathDescription></pathDescription>
+        <pathColor>(0,0,0)</pathColor>
+        <exclusiveWith>
+          <li>DeathKnightPath</li>
+          <li>BuccaneerPath</li>
+        </exclusiveWith>
+      </li>
     </availablePaths>
     <displayStrategy>FixedPosition</displayStrategy>
     <talentPointFormula>PerLevel</talentPointFormula>
