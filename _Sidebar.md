@@ -1,5 +1,6 @@
 [[Home]]
 * [[Installation]]
+* [[Best Practices]]
 * [[Quick Start]]
 * [[Files and Structure]]
      * [[TalentTreeSkinDef]]
