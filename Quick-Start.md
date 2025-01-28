@@ -22,6 +22,8 @@ Make sure Talented loads before your own Mod.
 ## **Step 2: Design Your Talent Tree**
 Visit the [Talent Tree Web App](https://grim-.github.io/Talented/) to visually design your talent tree.
 
+Please note trees made on the web app use auto generated names, this is not required.
+
  Connect nodes together, configure their properties, and export the design as an XML file.
 
 - **Save the Exported File**: Place the exported XML file in your mod’s `Defs` directory.
