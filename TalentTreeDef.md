@@ -43,6 +43,24 @@ The web app can generate these for you when you export your node arrangement.
  
 ```xml
 <availablePaths>
+           <li>
+        <name>DeathKnightPath</name>
+        <pathDescription></pathDescription>
+        <pathColor>(0,0,0)</pathColor>
+        <exclusiveWith>
+          <li>GravityMagePath</li>
+          <li>BuccaneerPath</li>
+        </exclusiveWith>
+      </li>
+      <li>
+        <name>BuccaneerPath</name>
+        <pathDescription></pathDescription>
+        <pathColor>(0,0,0)</pathColor>
+        <exclusiveWith>
+          <li>GravityMagePath</li>
+          <li>DeathKnightPath</li>
+        </exclusiveWith>
+      </li>
       <li>
         <name>GravityMagePath</name>
         <pathDescription></pathDescription>
