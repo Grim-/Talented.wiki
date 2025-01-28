@@ -2,9 +2,14 @@
 
 This guide outlines the recommended practices for organizing and implementing talent trees within the framework.
 
+As always I recommend using the Web App Editor for defining trees but it can be done manually.
+
+
+
+
 ## Directory Structure
 
-The framework follows a specific directory structure to maintain organization and clarity. Each talent tree should be contained within its own dedicated folder:
+The framework follows a specific directory structure to maintain organization and clarity. Each talent tree should be contained within its own dedicated folder, this allows you to import and export from the Web App without duplicating TalentNodeDefs and TalentDefs.
 
 ```
 Defs/
