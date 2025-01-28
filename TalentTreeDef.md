@@ -36,6 +36,11 @@ The web app can generate these for you when you export your node arrangement.
     <li>ROOT_NODE</li>
   </nodes>
 
+#### availablePaths
+- **Type:** `List<TalentPath>`
+- **Description:** A collection of the data of all paths used in this tree, if you use the web app this is generated for you.
+- **Example:** `"(800,600)"`
+
 ### Example Def
 
 ```xml
