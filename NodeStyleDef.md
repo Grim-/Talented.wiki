@@ -17,7 +17,7 @@
     <!-- Visual NodeStyleDef reference to use for the visuals, defaults DefaultNodeStyle if not specified -->
     <style>CapstoneNodeStyle</style>
     
-    <!-- List of talents/abilities this node unlocks -->
+    <!-- List of TalentDefs this node can unlock -->
     <upgrades>
         <li>ArmyOfTheDeadUltimate</li>
     </upgrades>
@@ -36,7 +36,7 @@ Each TalentTreeNodeDef requires:
 - `position`: X,Y coordinates in the talent tree, only used by FixedPosition display.
 - `type`: Node classification (Normal in this case)
 - `style`: References a NodeStyleDef for visual appearance ,defaults DefaultNodeStyle if not specified 
-- `upgrades`: List of abilities/talents unlocked by this node
-- `path`: The talent tree path this node belongs to
+- `upgrades`: List of TalentDefs this node can unlock
+- `path`: The talent tree path this node belongs to if any
 
-This example shows a node that unlocks the ArmyOfTheDeadUltimate ability in the Death Knight talent path, using the CapstoneNodeStyle for its visual appearance.
+This example shows a node that unlocks the ArmyOfTheDeadUltimate ability in the Death Knight talent path, using the CapstoneNodeStyle for its visual appearance as it is final ability of the Death Knight Path.
