@@ -39,7 +39,22 @@ The web app can generate these for you when you export your node arrangement.
 #### availablePaths
 - **Type:** `List<TalentPath>`
 - **Description:** A collection of the data of all paths used in this tree, if you use the web app this is generated for you.
-- **Example:** `"(800,600)"`
+- **Example:**   
+ 
+```xml
+<availablePaths>
+      <li>
+        <name>GravityMagePath</name>
+        <pathDescription></pathDescription>
+        <pathColor>(0,0,0)</pathColor>
+        <exclusiveWith>
+          <li>DeathKnightPath</li>
+          <li>BuccaneerPath</li>
+        </exclusiveWith>
+      </li>
+    </availablePaths>
+```
+
 
 ### Example Def
 
