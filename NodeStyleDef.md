@@ -3,18 +3,18 @@
 ```xml
 <Talented.TalentTreeNodeDef>
     <!-- Unique identifier for the node -->
-    <defName>Node_1737940031273_9864</defName>
+    <defName>SomeNodeDefName</defName>
     
     <!-- Display name of the node -->
     <label>New Node</label>
     
-    <!-- Position in the talent tree (X,Y coordinates) -->
+    <!-- Position in the talent tree (X,Y coordinates) used by FixedPosition display only -->
     <position>(276,86)</position>
     
     <!-- Node type -->
     <type>Normal</type>
     
-    <!-- Visual style reference -->
+    <!-- Visual NodeStyleDef reference to use for the visuals, defaults DefaultNodeStyle if not specified -->
     <style>CapstoneNodeStyle</style>
     
     <!-- List of talents/abilities this node unlocks -->
@@ -33,9 +33,9 @@ Each TalentTreeNodeDef requires:
 
 - `defName`: A unique identifier for the node
 - `label`: The display name shown in the UI
-- `position`: X,Y coordinates in the talent tree
+- `position`: X,Y coordinates in the talent tree, only used by FixedPosition display.
 - `type`: Node classification (Normal in this case)
-- `style`: References a NodeStyleDef for visual appearance
+- `style`: References a NodeStyleDef for visual appearance ,defaults DefaultNodeStyle if not specified 
 - `upgrades`: List of abilities/talents unlocked by this node
 - `path`: The talent tree path this node belongs to
 
