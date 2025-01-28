@@ -12,7 +12,7 @@ Built with the same principles that RimWorld was developed upon, almost every sy
 
 Create your talent tree definitions using the **visual design web app**, where you can intuitively design your trees, upgrades, and paths:
 
-[**[Talent Tree Creator Web App](https://grim-.github.io/Talented/)**](https://grim-.github.io/Talented/)
+[Talent Tree Creator Web App](https://grim-.github.io/Talented/)
 
 Head over to the "Getting Started" section to learn how to set up your own talent tree!
 
